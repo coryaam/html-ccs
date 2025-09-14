@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Саперави - Грузинская кухня</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Саперави</h1>
+            <p>Настоящая грузинская кухня</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#reservation">Забронировать стол</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h2>Добро пожаловать в Грузию!</h2>
+            <p>Погрузитесь в атмосферу гостеприимства и насладитесь аутентичными блюдами</p>
+            <button>Забронировать стол</button>
+        </section>
+
+        <section id="about">
+            <h2>О нашем кафе</h2>
+            <p>Ресторан "Саперави" предлагает гостям окунуться в атмосферу настоящей Грузии. Мы готовим по традиционным рецептам, используя только свежие продукты и специально привезенные spices.</p>
+            <p>Наш шеф-повар родом из Кахетии - региона, известного своим гостеприимством и кулинарными традициями.</p>
+        </section>
+
+        <section id="menu">
+            <h2>Наше меню</h2>
+            
+            <div class="menu-category">
+                <h3>Хлеб и выпечка</h3>
+                <div class="menu-item">
+                    <h4>Хачапури по-аджарски</h4>
+                    <p>Лодочка из теста с сыром сулугуни и яйцом</p>
+                    <span>450 руб.</span>
+                </div>
+                <div class="menu-item">
+                    <h4>Хачапури по-мегрельски</h4>
+                    <p>Сдобная лепешка с двойной порцией сыра</p>
+                    <span>420 руб.</span>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3>Закуски</h3>
+                <div class="menu-item">
+                    <h4>Пхали</h4>
+                    <p>Овощная закуска из шпината, грецких орехов и spices</p>
+                    <span>320 руб.</span>
+                </div>
+                <div class="menu-item">
+                    <h4>Лобио</h4>
+                    <p>Традиционная фасолевая закуска с грецкими орехами и кинзой</p>
+                    <span>290 руб.</span>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3>Основные блюда</h3>
+                <div class="menu-item">
+                    <h4>Хинкали</h4>
+                    <p>8 шт. Свинина и говядина с бульоном и spices</p>
+                    <span>480 руб.</span>
+                </div>
+                <div class="menu-item">
+                    <h4>Чанахи</h4>
+                    <p>Баранина, тушенная с баклажанами, картофелем и томатами</p>
+                    <span>620 руб.</span>
+                </div>
+                <div class="menu-item">
+                    <h4>Сациви</h4>
+                    <p>Курица в ореховом соусе с garlic и spices</p>
+                    <span>520 руб.</span>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3>Десерты</h3>
+                <div class="menu-item">
+                    <h4>Чурчхела</h4>
+                    <p>Традиционная грузинская сладость из орехов в виноградном соке</p>
+                    <span>280 руб.</span>
+                </div>
+                <div class="menu-item">
+                    <h4>Пеламуши</h4>
+                    <p>Десерт из виноградного сока и кукурузной муки</p>
+                    <span>240 руб.</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2>Галерея</h2>
+            <div class="gallery-container">
+                <div class="gallery-item">Фото интерьера 1</div>
+                <div class="gallery-item">Фото блюда 1</div>
+                <div class="gallery-item">Фото интерьера 2</div>
+                <div class="gallery-item">Фото блюда 2</div>
+                <div class="gallery-item">Фото мероприятия</div>
+                <div class="gallery-item">Фото шеф-повара</div>
+            </div>
+        </section>
+
+        <section id="reservation">
+            <h2>Забронировать стол</h2>
+            <form>
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="date">Дата</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Время</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Количество гостей</label>
+                    <input type="number" id="guests" name="guests" min="1" max="20" required>
+                </div>
+                <div class="form-group">
+                    <label for="comments">Особые пожелания</label>
+                    <textarea id="comments" name="comments"></textarea>
+                </div>
+                <button type="submit">Отправить заявку</button>
+            </form>
+        </section>
+
+        <section id="contacts">
+            <h2>Контакты</h2>
+            <div class="contact-info">
+                <div class="address">
+                    <h3>Адрес</h3>
+                    <p>г. Москва, ул. Арбат, 25</p>
+                </div>
+                <div class="hours">
+                    <h3>Часы работы</h3>
+                    <p>Пн-Чт: 11:00 - 23:00</p>
+                    <p>Пт-Сб: 11:00 - 01:00</p>
+                    <p>Вс: 11:00 - 23:00</p>
+                </div>
+                <div class="phone">
+                    <h3>Телефон</h3>
+                    <p>+7 (495) 123-45-67</p>
+                </div>
+            </div>
+            <div class="map">
+                <p>Карта: [Здесь будет карта]</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <h3>Мы в соцсетях</h3>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">VK</a></li>
+                </ul>
+            </div>
+            <div class="newsletter">
+                <h3>Подпишитесь на рассылку</h3>
+                <form>
+                    <input type="email" placeholder="Ваш email">
+                    <button type="submit">Подписаться</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 Ресторан грузинской кухни "Саперави". Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
